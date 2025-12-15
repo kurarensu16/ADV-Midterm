@@ -25,4 +25,4 @@ print(f"Age: {age}")
 print(f"Course: {selected_course}")
 print(f"Subjects: {subjects}")
 print(f"Total Payment: PHP {total_payment}")
-
+print("Thank You!!!!")
